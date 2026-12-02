@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Midnight Blue",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "base", "color": "#121620", "name": "Midnight Base" },
+        { "slug": "contrast", "color": "#F1F5F9", "name": "Primary Text" },
+        { "slug": "accent-1", "color": "#60A5FA", "name": "Sky Blue" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#121620",
+      "text": "#F1F5F9"
+    }
+  }
+}

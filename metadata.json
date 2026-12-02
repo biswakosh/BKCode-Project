@@ -1,0 +1,6 @@
+{
+  "name": "BKCode",
+  "description": "BKCode – Modern desktop AI coding assistant interface for building, debugging, and refactoring software.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

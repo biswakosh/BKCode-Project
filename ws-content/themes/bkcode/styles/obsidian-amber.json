@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Obsidian Amber",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "base", "color": "#181615", "name": "Obsidian Base" },
+        { "slug": "contrast", "color": "#FAF5F0", "name": "Warm Text" },
+        { "slug": "accent-1", "color": "#F59E0B", "name": "Studio Amber" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#181615",
+      "text": "#FAF5F0"
+    }
+  }
+}

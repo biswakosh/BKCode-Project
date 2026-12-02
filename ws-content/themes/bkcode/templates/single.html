@@ -1,0 +1,27 @@
+<!-- wp:template-part {"slug":"header"} /-->
+<main class="wp-block-group" style="padding-top:2rem;">
+  <div class="bk-layout-with-sidebar">
+    <article>
+      <div style="margin-bottom:1.5rem;">
+        <div style="display:flex;align-items:center;gap:10px;font-size:0.85rem;color:var(--bk-muted);margin-bottom:0.75rem;">
+          <!-- wp:post-terms {"term":"category"} /-->
+          <span>·</span>
+          <!-- wp:post-date /-->
+          <span>·</span>
+          <!-- wp:post-author-name /-->
+        </div>
+        <!-- wp:post-title {"level":1} /-->
+      </div>
+      <div style="margin-bottom:1.75rem;">
+        <!-- wp:post-featured-image /-->
+      </div>
+      <!-- wp:post-content /-->
+      <div style="margin-top:2rem;">
+        <!-- wp:post-terms {"term":"post_tag"} /-->
+      </div>
+      <!-- wp:comments /-->
+    </article>
+    <!-- wp:template-part {"slug":"sidebar"} /-->
+  </div>
+</main>
+<!-- wp:template-part {"slug":"footer"} /-->

@@ -1,0 +1,33 @@
+<!-- wp:template-part {"slug":"header"} /-->
+<main class="wp-block-group">
+  <div class="bk-layout-with-sidebar">
+    <div>
+      <!-- wp:query {"query":{"perPage":10,"postType":"post"}} -->
+      <div class="wp-block-query">
+        <!-- wp:post-template -->
+          <article>
+            <div style="display:flex;align-items:center;gap:10px;font-size:0.82rem;color:var(--bk-muted);margin-bottom:0.4rem;">
+              <!-- wp:post-terms {"term":"category"} /-->
+              <span>·</span>
+              <!-- wp:post-date /-->
+              <span>·</span>
+              <!-- wp:post-author-name /-->
+            </div>
+            <!-- wp:post-title {"level":2,"isLink":true} /-->
+            <!-- wp:post-excerpt /-->
+          </article>
+        <!-- /wp:post-template -->
+        <!-- wp:query-no-results -->
+          <div class="bk-panel-card">
+            <p style="margin:0 0 12px;">No entries found in this archive.</p>
+            <!-- wp:search /-->
+          </div>
+        <!-- /wp:query-no-results -->
+        <!-- wp:query-pagination /-->
+      </div>
+      <!-- /wp:query -->
+    </div>
+    <!-- wp:template-part {"slug":"sidebar"} /-->
+  </div>
+</main>
+<!-- wp:template-part {"slug":"footer"} /-->

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1180px"
+    },
+    "color": {
+      "palette": [
+        { "slug": "base", "color": "#1C1C1C", "name": "Workspace Base" },
+        { "slug": "sidebar", "color": "#202020", "name": "Sidebar Surface" },
+        { "slug": "composer", "color": "#292929", "name": "Composer Surface" },
+        { "slug": "contrast", "color": "#F5F5F5", "name": "Primary Text" },
+        { "slug": "muted", "color": "#A0A0A0", "name": "Secondary Text" },
+        { "slug": "accent-1", "color": "#3B82F6", "name": "BKCode Blue" },
+        { "slug": "accent-2", "color": "#22C55E", "name": "Terminal Green" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "heading",
+          "name": "Plus Jakarta Sans",
+          "fontFamily": "'Plus Jakarta Sans', system-ui, sans-serif"
+        },
+        {
+          "slug": "mono",
+          "name": "JetBrains Mono",
+          "fontFamily": "'JetBrains Mono', ui-monospace, monospace"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#1C1C1C",
+      "text": "#F5F5F5"
+    },
+    "typography": {
+      "fontFamily": "'Plus Jakarta Sans', system-ui, sans-serif"
+    }
+  }
+}

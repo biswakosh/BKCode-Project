@@ -1,0 +1,20 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Emerald Terminal",
+  "settings": {
+    "color": {
+      "palette": [
+        { "slug": "base", "color": "#151A17", "name": "Terminal Base" },
+        { "slug": "contrast", "color": "#ECFDF5", "name": "Primary Text" },
+        { "slug": "accent-1", "color": "#22C55E", "name": "Terminal Emerald" }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#151A17",
+      "text": "#ECFDF5"
+    }
+  }
+}

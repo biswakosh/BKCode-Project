@@ -1,0 +1,37 @@
+<!-- wp:template-part {"slug":"header"} /-->
+<main class="wp-block-group">
+  <!-- wp:pattern {"slug":"bkcode/hero-workspace"} /-->
+  <!-- wp:pattern {"slug":"bkcode/developer-stack"} /-->
+  <!-- wp:pattern {"slug":"bkcode/project-showcase"} /-->
+
+  <div class="bk-layout-with-sidebar" style="margin-top:2rem;">
+    <div>
+      <h2 style="margin:0 0 14px;font-size:1.35rem;color:var(--bk-text);">Latest Publications</h2>
+      <!-- wp:query {"query":{"perPage":6,"postType":"post"}} -->
+      <div class="wp-block-query">
+        <!-- wp:post-template -->
+          <article>
+            <div style="display:flex;align-items:center;gap:10px;font-size:0.82rem;color:var(--bk-muted);margin-bottom:0.5rem;">
+              <!-- wp:post-terms {"term":"category"} /-->
+              <span>·</span>
+              <!-- wp:post-date /-->
+              <span>·</span>
+              <!-- wp:post-author-name /-->
+            </div>
+            <!-- wp:post-title {"level":2,"isLink":true} /-->
+            <!-- wp:post-excerpt /-->
+          </article>
+        <!-- /wp:post-template -->
+        <!-- wp:query-no-results -->
+          <div class="bk-panel-card">
+            <p style="margin:0;">No posts published yet. Open <a href="/ws-admin/">Workshop Admin</a> to publish content.</p>
+          </div>
+        <!-- /wp:query-no-results -->
+        <!-- wp:query-pagination /-->
+      </div>
+      <!-- /wp:query -->
+    </div>
+    <!-- wp:template-part {"slug":"sidebar"} /-->
+  </div>
+</main>
+<!-- wp:template-part {"slug":"footer"} /-->

@@ -1,0 +1,16 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.bkcode-projects/
+.bkcode-workstation/
+.bkcode-data/
+__pycache__/
+*.pyc
+ws-content/workshop.db-shm
+ws-content/workshop.db-wal
+
